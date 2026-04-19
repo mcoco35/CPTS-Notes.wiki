@@ -1,5 +1,22 @@
 ### [🏠 Home](Home)
 ### [🗺️ Pentest Playbook](Pentest-Playbook)
+* [[Port 21 - FTP|Playbook-Port-21-FTP]]
+* [[Port 22 - SSH|Playbook-Port-22-SSH]]
+* [[Port 25 - SMTP|Playbook-Port-25-SMTP]]
+* [[Port 53 - DNS|Playbook-Port-53-DNS]]
+* [[Port 80/443 - HTTP(S)|Playbook-Port-80-443-HTTP]]
+* [[Port 88 - Kerberos|Playbook-Port-88-Kerberos]]
+* [[Port 110 - POP3|Playbook-Port-110-POP3]]
+* [[Port 139/445 - SMB|Playbook-Port-139-445-SMB]]
+* [[Port 161 - SNMP|Playbook-Port-161-SNMP]]
+* [[Port 389/636 - LDAP|Playbook-Port-389-636-LDAP]]
+* [[Port 1433 - MSSQL|Playbook-Port-1433-MSSQL]]
+* [[Port 1521 - Oracle|Playbook-Port-1521-Oracle]]
+* [[Port 2049 - NFS|Playbook-Port-2049-NFS]]
+* [[Port 3306 - MySQL|Playbook-Port-3306-MySQL]]
+* [[Port 3389 - RDP|Playbook-Port-3389-RDP]]
+* [[Port 5432 - Postgres|Playbook-Port-5432-Postgres]]
+* [[Port 5985 - WinRM|Playbook-Port-5985-WinRM]]
 
 ---
 
