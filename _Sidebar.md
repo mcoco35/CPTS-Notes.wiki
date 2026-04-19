@@ -1,5 +1,14 @@
 ### [🏠 Home](Home)
 ### [🗺️ Pentest Playbook](Pentest-Playbook)
+
+**🧠 Methodology Playbooks**
+* [[Active Directory Path|Playbook-Methodology-Active-Directory]]
+* [[Pivoting & Tunneling|Playbook-Methodology-Pivoting]]
+* [[Payloads & Evasion|Playbook-Methodology-Payloads-Evasion]]
+* [[Linux PrivEsc|Playbook-Methodology-Linux-PrivEsc]]
+* [[Windows PrivEsc|Playbook-Methodology-Windows-PrivEsc]]
+
+**🔌 Service Playbooks**
 * [[Port 21 - FTP|Playbook-Port-21-FTP]]
 * [[Port 22 - SSH|Playbook-Port-22-SSH]]
 * [[Port 25 - SMTP|Playbook-Port-25-SMTP]]
