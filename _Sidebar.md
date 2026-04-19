@@ -26,7 +26,7 @@
   * [[File Transfer|My-Certifications-Cpts-Notes-File-Transfer]]
   * [[File Upload Attacks|My-Certifications-Cpts-Notes-File-Upload-Attacks]]
   * [[File Inclusion|My-Certifications-Cpts-Notes-File-Inclusion]]
-  * [[Shells and Payloads|My-Certifications-Cpts-Notes-Shells-And-Payloads]]
+
   * [[Upgrading TTY Shell|My-Certifications-Cpts-Notes-Upgrading-Tty-Shell]]
   * [[Using Metasploit|My-Certifications-Cpts-Notes-Using-The-Metasploit-Framework]]
   * [[Ligolo-ng|My-Certifications-Cpts-Notes-Ligolo-Ng]]
@@ -105,7 +105,7 @@
   * [[Bug Bounty ▸|Pentest-Notes-Bug-Bounty-Hunting]]
     * [[Tools|Pentest-Notes-Bug-Bounty-Hunting-Bug-Bounty-Tools]]
   * [[Utilities & Payloads ▸|Pentest-Notes-Utilities-Scripts-And-Payloads]]
-    * [[Shells & Payloads|Pentest-Notes-Utilities-Scripts-And-Payloads-Shells-And-Payloads]]
+
     * [[Metasploit|Pentest-Notes-Utilities-Scripts-And-Payloads-Metasploit-Framework]]
     * [[File Transfers|Pentest-Notes-Utilities-Scripts-And-Payloads-File-Transfers]]
     * [[Pivoting|Pentest-Notes-Utilities-Scripts-And-Payloads-Pivoting-Tunneling-Port-Forwarding]]
