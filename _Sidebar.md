@@ -1,4 +1,5 @@
 ### [🏠 Home](Home)
+### [🗺️ Pentest Playbook](Pentest-Playbook)
 
 ---
 

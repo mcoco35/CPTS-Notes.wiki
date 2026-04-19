@@ -2,6 +2,9 @@
 
 > Personal penetration testing notes — cloned and adapted from [x3m1sec's GitBook](https://x3m1sec.gitbook.io/notes)
 
+## 🗺️ [Pentest Playbook](Pentest-Playbook) ← START HERE
+> **Follow the engagement lifecycle step-by-step:** Scanning → Enumeration → Exploitation → PrivEsc → Lateral Movement. Every phase has commands and links to your notes.
+
 ---
 
 ## 🎓 CPTS Study Path
